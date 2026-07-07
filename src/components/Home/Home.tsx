@@ -1,4 +1,5 @@
 import { Box, Button, Typography } from "@mui/material";
+import homeBackground from "../../assets/HomeBackground.png";
 
 const Home = () => {
   return (
@@ -41,7 +42,9 @@ const styles = {
     alignItems: "center",
     justifyContent: "flex-end",
     backgroundImage:
-      "linear-gradient(to right, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.1)), url('src/assets/HomeBackground.png')",
+      "linear-gradient(to right, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.1)), url('" +
+      homeBackground +
+      "')",
     backgroundSize: "cover",
     backgroundPosition: "center",
     backgroundRepeat: "no-repeat",

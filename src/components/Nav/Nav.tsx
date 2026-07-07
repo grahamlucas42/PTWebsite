@@ -1,15 +1,11 @@
 import Box from "@mui/material/Box";
 import { Link } from "react-router-dom";
+import logoImage from "/LGpersonaltraining.png";
 
 const Nav = () => {
   return (
     <nav style={styles.navbar}>
-      <Box
-        style={styles.logo}
-        component='img'
-        src='src\assets\LGpersonaltraining.png'
-        alt='Logo'
-      />
+      <Box style={styles.logo} component='img' src={logoImage} alt='Logo' />
       <Box style={styles.actions}>
         <Link style={styles.navs} to='/'>
           Home

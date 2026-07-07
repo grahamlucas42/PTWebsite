@@ -3,6 +3,7 @@ import PriceTable from "./PriceTable";
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import useMediaQuery from "@mui/material/useMediaQuery";
+import trainBackground from "../../assets/TrainWithMeBackground.png";
 
 const Train = () => {
   const isNarrow = useMediaQuery("(max-width: 1080px)");
@@ -25,7 +26,9 @@ const Train = () => {
         minHeight: "100vh",
         marginTop: "-88px",
         backgroundImage:
-          "linear-gradient(to right, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.1)), url('src/assets/TrainWithMeBackground.png')",
+          "linear-gradient(to right, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.1)), url('" +
+          trainBackground +
+          "')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
